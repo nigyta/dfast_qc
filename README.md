@@ -78,7 +78,7 @@ dqc_ref_manager.py download
 As `DQC_REFERENCE_COMPACT` does not contain reference genomes for ANI calculation, `dfast_qc` will attempt to download the required genomes in an on-the-fly manner during the run (internet connection is required). Therefore, it takes extra time for downloding them (~1min).  
 We will update `DQC_REFERENCE_COMPACT` periodically, please update it by running `dqc_ref_manager.py` again.  
 
-The `dqc_ref_manager.py` script downloads the reference data from our web service (https://dfast.ddbj.nig.ac.jp). If file downloads fail due to server maintenance or other issues, please manually obtain the reference data from [this site](https://dfast.annotation.jp).
+The `dqc_ref_manager.py` script downloads the reference data from our web service (https://dfast.ddbj.nig.ac.jp).
 
 If you want to prepre `DQC_REFERENCE_FULL`, please follow the procedure [below](#for-power-users).
   
@@ -352,10 +352,6 @@ Mash sketching (step 4) may fail when running with multiple threads. To avoid er
 
 When the newer version of the GTDB representative genomes become available, repeat these steps.
 
-<!-- 
-## Troubleshooting
-The reference data for DFAST_QC is normally available from our web service (https://dfast.ddbj.nig.ac.jp). However, due to a system replacement on our institute’s supercomputer, the web service will be unavailable from mid-February to early March 2025. During this period, the `dqc_ref_manager.py` script will not work. Instead, please manually download the data (`dqc_reference_compact.tar.gz`) from https://dfast.annotation.jp and follow the instructions in the README file available at the site.)
- -->
 
 ## Citation
 If you use DFAST-QC, please cite:
